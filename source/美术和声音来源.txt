@@ -1,0 +1,73 @@
+﻿暮湾  ·  Sunset Run     |     17 号公路
+
+场景与声音
+
+游戏中的 Vela S3 座舱、交通车辆、线路、路标、公路设施、桥梁、房屋和海鸟为项目内制作。路线、山体及海上岩柱由参数化网格生成。天空融合两幅 HDR 天空照片，海面、车漆和镜头光效由实时着色器处理。部分植被使用 Blender 烘焙的多视角图层。引擎声、环境声、音效和可选的原创器乐曲 Headlands 由项目合成脚本生成。游戏界面调用系统字体。
+
+外部美术素材来自 Poly Haven，按 CC0 许可提供。下列链接指向对应资源和作者信息。
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+
+天空环境
+
+Qwantani Sunset (Pure Sky)  —  Greg Zaal, Jarod Guest
+https://polyhaven.com/a/qwantani_sunset_puresky
+Kloppenheim 06 (Pure Sky)  —  Greg Zaal, Jarod Guest
+https://polyhaven.com/a/kloppenheim_06_puresky
+
+路面、地貌与座舱材质
+
+Asphalt 02  —  Rob Tuytel
+https://polyhaven.com/a/asphalt_02
+Gravel Road  —  Amal Kumar
+https://polyhaven.com/a/gravel_road
+Aerial Grass Rock  —  Rob Tuytel
+https://polyhaven.com/a/aerial_grass_rock
+Cliff Side  —  James Ray Cock, Jenelle van Heerden, Dario Barresi
+https://polyhaven.com/a/cliff_side
+Brown Leather  —  Rob Tuytel
+https://polyhaven.com/a/brown_leather
+Rock Face 03  —  Dario Barresi, Rico Cilliers
+https://polyhaven.com/a/rock_face_03
+Concrete Wall 004  —  Dario Barresi, Charlotte Baglioni
+https://polyhaven.com/a/concrete_wall_004
+Rocky Terrain 02  —  Amal Kumar
+https://polyhaven.com/a/rocky_terrain_02
+
+植被烘焙原型
+
+Fir Tree 01  —  Rob Tuytel, Rico Cilliers
+https://polyhaven.com/a/fir_tree_01
+Fir Sapling Medium  —  Rob Tuytel, Rico Cilliers
+https://polyhaven.com/a/fir_sapling_medium
+Fern 02  —  Rob Tuytel, Rico Cilliers
+https://polyhaven.com/a/fern_02
+Wild Rooibos Bush  —  James Ray Cock, Jenelle van Heerden
+https://polyhaven.com/a/wild_rooibos_bush
+Shrub 02  —  Rico Cilliers
+https://polyhaven.com/a/shrub_02
+Island Tree 01  —  Rob Tuytel, Rico Cilliers
+https://polyhaven.com/a/island_tree_01
+Grass Medium 02  —  Rico Cilliers
+https://polyhaven.com/a/grass_medium_02
+
+岩石和海崖实景扫描
+
+Coast Rocks 03  —  Rob Tuytel, Rico Cilliers
+https://polyhaven.com/a/coast_rocks_03
+Coastal Cliff 02  —  Rob Tuytel
+https://polyhaven.com/a/coastal_cliff_02
+Namaqualand Boulder 06  —  Greg Zaal, Jenelle van Heerden
+https://polyhaven.com/a/namaqualand_boulder_06
+
+公开版的仪表和路牌
+
+字样使用 Roboto Condensed 2 静态字重生成，游戏内只保存栅格贴图。字库文件未随游戏分发。
+Roboto Condensed 2  —  Copyright 2011 Google Inc.  ·  Apache License 2.0
+https://github.com/googlefonts/roboto-2
+https://www.apache.org/licenses/LICENSE-2.0
+
+游戏引擎
+
+Godot Engine 4.5.1 stable mono  ·  https://godotengine.org/
+引擎和第三方组件声明见同目录的 Godot-LICENSE.txt 及 Godot-thirdparty.txt。

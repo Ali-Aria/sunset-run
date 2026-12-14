@@ -1,0 +1,27 @@
+# Build output and editor caches
+.godot/
+/dist/
+/tests/
+/source/audio_sources/
+/source/downloads/
+__pycache__/
+*.py[cod]
+*.exe
+*.pck
+*.zip
+*.avi
+*.mp4
+*.wav.tmp
+*.blend[0-9]*
+*.log
+*.tmp
+*.user
+*.editorconfig.local
+.env
+.env.*
+.vscode/
+.idea/
+/media/SunsetRun_*.png
+**/照片/
+.DS_Store
+Thumbs.db

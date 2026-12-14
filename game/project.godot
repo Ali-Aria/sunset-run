@@ -1,0 +1,43 @@
+; Sunset Run / 暮湾
+config_version=5
+
+[application]
+config/name="暮湾  ·  Sunset Run"
+run/main_scene="res://scenes/drive.tscn"
+config/features=PackedStringArray("4.5", "Forward Plus")
+config/icon="res://assets/crest.svg"
+boot_splash/bg_color=Color(0.025, 0.033, 0.046, 1)
+boot_splash/show_image=false
+
+[editor]
+movie_writer/mjpeg_quality=0.965
+
+[display]
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/size/window_width_override=1440
+window/size/window_height_override=810
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/vsync/vsync_mode=1
+
+[physics]
+common/physics_ticks_per_second=120
+common/max_physics_steps_per_frame=12
+3d/default_gravity=9.81
+
+[rendering]
+renderer/rendering_method="forward_plus"
+anti_aliasing/quality/msaa_3d=2
+anti_aliasing/quality/screen_space_aa=0
+textures/default_filters/anisotropic_filtering_level=3
+lights_and_shadows/directional_shadow/size=4096
+lights_and_shadows/directional_shadow/soft_shadow_filter_quality=2
+environment/ssao/quality=2
+environment/ssao/half_size=true
+environment/glow/upscale_mode=1
+mesh_lod/lod_change/threshold_pixels=2.3
+
+[audio]
+driver/mix_rate=48000
+driver/output_latency=30

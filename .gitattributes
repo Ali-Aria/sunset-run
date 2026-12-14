@@ -1,0 +1,16 @@
+* text=auto
+*.gd text eol=lf
+*.gdshader text eol=lf
+*.tscn text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.csv text eol=lf
+*.bin binary
+*.blend binary
+*.glb binary
+*.jpg binary
+*.png binary
+*.ico binary
+*.hdr binary
+*.ogg binary
+*.wav binary
